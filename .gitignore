@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.env
+
+index.faiss
+chunks.pkl
+
+*.pyc
+*.pyo
+*.pyd
+
+.DS_Store
